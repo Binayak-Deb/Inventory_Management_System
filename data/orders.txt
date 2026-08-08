@@ -1,0 +1,111 @@
+Milk x2 = $200.00
+Biscuit x1 = $50.00
+Chips x3 = $45.00
+Laptop x1 = $20000.00
+Imotil x4 = $116.00
+Total: $20411.00
+TV x1 = $23456.00
+Total: $23456.00
+Napa x3 = $36.00
+Meril x2 = $64.00
+Total: $100.00
+Milk x2 = $200.00
+Chips x3 = $45.00
+Total: $245.00
+Steel x2 = $690.00
+Gold x3 = $10692.00
+Total: $11382.00
+Keyboard x1 = $145.00
+Mouse x1 = $156.00
+Total: $301.00
+Bread x2 = $80.00
+Chips x1 = $15.00
+Total: $95.00
+Mouse x30 = $4680.00
+Total: $4680.00
+Mouse x10 = $1560.00
+Total: $1560.00
+Chips x3 = $45.00
+Total: $45.00
+Biscuit x1 = $50.00
+Total: $50.00
+Milk x1 = $100.00
+Chips x4 = $60.00
+Total: $160.00
+Milk x1 = $100.00
+Laptop x2 = $40000.00
+Total: $40100.00
+TV x2 = $46912.00
+Pentonix x1 = $34.00
+Total: $46946.00
+Milk x1 = $100.00
+Total: $100.00
+Bread x1 = $40.00
+Laptop x2 = $40000.00
+Total: $40040.00
+Milk x2 = $200.00
+Keyboard x3 = $435.00
+Total: $635.00
+Milk x1 = $100.00
+Biscuit x2 = $100.00
+Total: $200.00
+Milk x1 = $100.00
+TV x2 = $46912.00
+Total: $47012.00
+Milk x2 = $200.00
+Biscuit x4 = $200.00
+Chips x3 = $45.00
+Total: $445.00
+Milk x3 = $300.00
+Meril x3 = $96.00
+Total: $396.00
+Milk x3 = $300.00
+Biscuit x5 = $250.00
+Total: $550.00
+Milk x2 = $200.00
+Biscuit x1 = $50.00
+Total: $250.00
+Lax x11 = $165.00
+Total: $165.00
+Lax x4 = $60.00
+Total: $60.00
+Mouse x5 = $780.00
+Total: $780.00
+Chips x60 = $900.00
+Total: $900.00
+Gold x70 = $249480.00
+Lax x4 = $60.00
+Lax x3 = $45.00
+Mouse x5 = $780.00
+Total: $250365.00
+Milk x2 = $200.00
+Bread x3 = $120.00
+Meril x4 = $128.00
+Total: $448.00
+Milk x3 = $300.00
+TV x1 = $23456.00
+Total: $23756.00
+Milk x1 = $100.00
+Total: $100.00
+Bread x1 = $40.00
+Total: $40.00
+Milk x2 = $200.00
+Imotil x3 = $87.00
+Total: $287.00
+Pentonix x2 = $68.00
+Napa x5 = $60.00
+Imotil x7 = $203.00
+Total: $331.00
+Chips x1 = $15.00
+Total: $15.00
+Napa x2 = $24.00
+Total: $24.00
+Milk x2 = $220.00
+TV x1 = $23456.00
+Imotil x5 = $145.00
+Silver x2 = $1356.00
+Total: $25177.00
+TV x2 = $46912.00
+Bread x3 = $120.00
+Napa x4 = $48.00
+Total: $47080.00

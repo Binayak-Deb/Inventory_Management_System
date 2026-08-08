@@ -1,0 +1,16 @@
+Food,Milk,110.0,128
+Food,Bread,40.0,120
+Food,Biscuit,50.0,186
+Food,Chips,15.0,13
+Electronics,TV,23456.0,475
+Electronics,Laptop,20000.0,140
+Electronics,Mouse,150.0,11
+Electronics,Keyboard,145.0,41
+Soap,Meril,32.0,58
+Medicine,Napa,12.0,220
+Medicine,Pentonix,34.0,121
+Medicine,Imotil,29.0,219
+Meterial,Steel,345.0,87
+Meterial,Silver,678.0,74
+Meterial,Gold,3564.0,3
+Soap,Lax,15.0,7
